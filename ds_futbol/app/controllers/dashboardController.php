@@ -381,7 +381,8 @@
 		 *
 		 * Es el alcance de quien no da clase pero acompaña la operación —un
 		 * asistente de sede—: no tiene horarios propios, pero sí necesita
-		 * ver los de las sedes que atiende.
+		 * ver los de las sedes que atiende. Sólo se usa con quien puede ver el
+		 * reporte de asistencia (ver dashboard-operativo.php).
 		 */
 		public function horariosDeSedes(array $sedes){
 			if (!$sedes) { return []; }
